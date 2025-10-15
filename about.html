@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OJUTU — About</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">OT</div>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav">
+            <a href="index.html">HOME</a>
+            <a href="work.html">WORK</a>
+            <a href="about.html">ABOUT</a>
+            <a href="latest.html">LATEST</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content image-placeholder image-hero">
+            <h1 class="hero-title">We Are <span class="green-text">OJUTU</span></h1>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <h2 class="section-title green-text">Who We Are</h2>
+        <div class="about-content">
+            <div class="about-text">
+                OJUTU blends strategy and execution to create products people love. Our team combines fresh insight with seasoned intuition to bring delight and utility to consumers worldwide.
+            </div>
+            <div class="about-image-placeholder image-placeholder image-about"></div>
+        </div>
+
+        <h2 class="section-title">Our Partners</h2>
+        <div class="projects-grid">
+            <div class="image-placeholder image-project"></div>
+            <div class="image-placeholder image-project"></div>
+            <div class="image-placeholder image-project"></div>
+            <div class="image-placeholder image-project"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">OT</div>
+                <div class="footer-logo">OJUTU</div>
+                <p class="footer-tagline">Premium Design Solutions crafted with clarity and purpose.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="footer-contact">
+                <a href="mailto:hello@ojutu.studio" class="footer-link">hello@ojutu.studio</a>
+                <span class="footer-address">San Francisco, CA</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+            <span class="copyright">© <span id="year"></span> OJUTU. All rights reserved.</span>
+        </div>
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+            const toggle = document.querySelector('.menu-toggle');
+            const nav = document.getElementById('site-nav');
+            toggle.addEventListener('click', () => {
+                const isOpen = nav.classList.toggle('is-open');
+                toggle.setAttribute('aria-expanded', String(isOpen));
+            });
+        </script>
+    </footer>
+
+</body>
+</html>
+
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ojutú - Premium Design Solution</title>
+    <link href="styles.css" rel="stylesheet">
+    </head>
+<body>
+
+    <header class="header">
+        <div class="logo">OT</div>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav">
+            <a href="index.html">HOME</a>
+            <a href="work.html">WORK</a>
+            <a href="about.html">ABOUT</a>
+            <a href="latest.html">LATEST</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content image-placeholder image-hero">
+            <h1 class="hero-title">
+                Premium <span class="green-text">Design</span> Solution
+            </h1>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="section-header">
+            <h2 class="section-title">OUR PROJECT</h2>
+            <a href="#" class="view-link">VIEW</a>
+        </div>
+        
+        <div class="projects-grid">
+            <div class="project-card image-placeholder image-project">
+                <button class="explore-btn">EXPLORE</button>
+            </div>
+            <div class="project-card image-placeholder image-project">
+                <button class="explore-btn">EXPLORE</button>
+            </div>
+            <div class="project-card image-placeholder image-project">
+                <button class="explore-btn">EXPLORE</button>
+            </div>
+            <div class="project-card image-placeholder image-project">
+                <button class="explore-btn">EXPLORE</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <h2 class="section-title green-text">WHO OJUTU</h2>
+        <div class="about-content">
+            <div class="about-text">
+                Ojutú was born from the idea that design should breathe, not shout. Every detail has a purpose every curve, every color, every space. Our work is not just about how things look, but how they feel and connect.
+            </div>
+            <div class="about-image-placeholder image-placeholder image-about"></div>
+        </div>
+        <div class="full-width-placeholder image-placeholder image-wide"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">OT</div>
+                <div class="footer-logo">OJUTU</div>
+                <p class="footer-tagline">Premium Design Solutions crafted with clarity and purpose.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">Home</a>
+                <a href="#">Project</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-contact">
+                <a href="mailto:hello@ojutu.studio" class="footer-link">hello@ojutu.studio</a>
+                <span class="footer-address">San Francisco, CA</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+            <span class="copyright">© <span id="year"></span> OJUTU. All rights reserved.</span>
+        </div>
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+            const toggle = document.querySelector('.menu-toggle');
+            const nav = document.getElementById('site-nav');
+            toggle.addEventListener('click', () => {
+                const isOpen = nav.classList.toggle('is-open');
+                toggle.setAttribute('aria-expanded', String(isOpen));
+            });
+        </script>
+    </footer>
+
+</body>
+</html>

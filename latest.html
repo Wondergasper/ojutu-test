@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OJUTU — Latest</title>
+    <link href="styles.css" rel="stylesheet">
+    <style>
+        .latest-wrap { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--padding-sides) 80px; }
+        .latest-list { display: grid; gap: 28px; }
+        .latest-item { display: grid; grid-template-columns: 1fr 2fr; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid #ececec; }
+        .latest-item h3 { margin: 6px 0; }
+        .latest-meta { color: #777; font-size: 0.9rem; }
+        @media (max-width: 720px) { .latest-item { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">OT</div>
+        <nav class="nav">
+            <a href="index.html">HOME</a>
+            <a href="work.html">WORK</a>
+            <a href="about.html">ABOUT</a>
+            <a href="latest.html">LATEST</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content image-placeholder image-hero">
+            <h1 class="hero-title">The <span class="green-text">Latest</span></h1>
+        </div>
+    </section>
+
+    <section class="latest-wrap">
+        <div class="latest-list">
+            <article class="latest-item">
+                <div class="image-placeholder image-project"></div>
+                <div>
+                    <h3>TheraFace named Time Magazine Best Inventions</h3>
+                    <div class="latest-meta">Awards — Oct 2025</div>
+                    <p class="about-text">Recognition for innovative wellness product design and execution.</p>
+                </div>
+            </article>
+            <article class="latest-item">
+                <div class="image-placeholder image-project"></div>
+                <div>
+                    <h3>Come see us at IDC 23</h3>
+                    <div class="latest-meta">Conference — Sep 2025</div>
+                    <p class="about-text">We will present our approach to combining strategy and execution.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">OT</div>
+                <div class="footer-logo">OJUTU</div>
+                <p class="footer-tagline">Premium Design Solutions crafted with clarity and purpose.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="footer-contact">
+                <a href="mailto:hello@ojutu.studio" class="footer-link">hello@ojutu.studio</a>
+                <span class="footer-address">San Francisco, CA</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+            <span class="copyright">© <span id="year"></span> OJUTU. All rights reserved.</span>
+        </div>
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+</body>
+</html>
+
+
